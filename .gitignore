@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/lib/
+dist/
+.venv/
+venv/
+
+# 工具缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 构建中间产物（可重建）
+build/corpus_clean/
+build/raw_build/corpus_index.jsonl*
+build/raw_papers/
+build/open_sources/
+work/
+
+# 评测产物
+eval_results/
+*.log
+
+# 不要提交密钥
+.env
+*.key
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
